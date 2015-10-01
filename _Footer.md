@@ -1,1 +1,1 @@
-![](http://www.usb.ve/img/logo1.png)
+Laboratorio Docente de Aulas Computarizadas (LDAC) - 2015
