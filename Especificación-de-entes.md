@@ -1,4 +1,4 @@
-Descripción de los entes relevantes para el sistema. Cabe destacar que los entes no se refieren a entidades ni tablas en la base de datos. Este documento sólo describe pedazos de información recolectada como universo del discurso.
+Descripción de los entes relevantes para el sistema. Cabe destacar que los entes **no se refieren a entidades ni tablas en la base de datos**. Este documento sólo describe pedazos de información recolectada como universo del discurso.
 
 
 ### 1. Sala
