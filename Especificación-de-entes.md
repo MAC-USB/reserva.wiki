@@ -1,4 +1,7 @@
-### Sala
+Descripción de los entes relevantes para el sistema. Cabe destacar que los entes no se refieren a entidades ni tablas en la base de datos. Este documento sólo describe pedazos de información recolectada como universo del discurso.
+
+
+### 1. Sala
 **Descripción:** Espacio físico del edificio donde se puede dar clases.
 
 **Atributos:**
@@ -10,7 +13,7 @@
 * Posee video beam funcional
 * Software disponible (versiones incluídas) 
 
-### Departamento
+### 2. Departamento
 **Descripción**: Según los criterios de la universidad.
 
 **Atributos:**
@@ -19,7 +22,7 @@
 * Correo
 * Persona de contacto (nombre solamente)
 
-###Reservador
+###3. Reservador
 **Descripción**: Persona que puede hacer una reserva. Puede ser administrador o no. 
 
 **Atributos**:
@@ -28,7 +31,7 @@
 * Correo 
 * Departamento al que se asocia (a menos que sea administrador)
 
-###Responsable 
+###4. Responsable 
 **Descipción:** Persona responsable por la reserva. Puede ser cualquier persona que designe el departamento.
 
 **Atributos**:
@@ -37,7 +40,7 @@
 * Teléfono
 * Correo
 
-###Encargado
+###5. Encargado
 **Descripción**: Persona que imparte una clase en una sala. Puede ser cualquier persona que designe el responsable o el departamento
 
 **Atributos**:
@@ -49,7 +52,7 @@
 * Carrera (opcional)
 * Oficina (opcional)
 
-###Materia
+###6. Materia
 **Descripción**: Según los criterios de la universidad.
 
 **Atributos**:
@@ -58,7 +61,7 @@
 * Departamento al que pertenece
 
 
-###Reserva
+###7. Reserva
 **Descripción**: Secuencia de sala, materia, responsable, reservador y encargado (opcional).
 
 **Atributos**:
