@@ -28,3 +28,40 @@
 * Correo 
 * Departamento al que se asocia (a menos que sea administrador)
 
+###Responsable 
+**Descipción:** Persona responsable por la reserva. Puede ser cualquier persona que designe el departamento.
+
+**Atributos**:
+* Nombre
+* Título
+* Teléfono
+* Correo
+
+###Encargado
+**Descripción**: Persona que imparte una clase en una sala. Puede ser cualquier persona que designe el responsable o el departamento
+
+**Atributos**:
+* Nombre
+* Titulo (profesor, preparador, otro)
+* Correo
+* Teléfono
+* Carnet (opcional)
+* Carrera (opcional)
+* Oficina (opcional)
+
+###Materia
+**Descripción**: Según los criterios de la universidad.
+
+**Atributos**:
+* Código
+* Nombre
+* Departamento al que pertenece
+
+
+###Reserva
+**Descripción**: Secuencia de sala, materia, responsable, reservador y encargado (opcional).
+
+**Atributos**:
+* Horarios: dia, hora, semana
+* Requiere video-beam
+* Software mínimo requerido
