@@ -1,4 +1,4 @@
-# Reserva del Laboratorio Docente de Aulas Computarizadas (LDAC)
+## Reserva del Laboratorio Docente de Aulas Computarizadas (LDAC)
 
 ### Índice
 
