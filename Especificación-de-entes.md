@@ -65,6 +65,7 @@ Descripción de los entes relevantes para el sistema. Cabe destacar que los ente
 **Descripción**: Secuencia de sala, materia, responsable, reservador y encargado (opcional).
 
 **Atributos**:
-* Horarios: dia, hora, semana
+* Listas de horarios: lista compuesta de: dia, hora inicio, hora fin.
+* Lista de semanas activas: Números de las semanas a las que aplica la reserva.
 * Requiere video-beam
-* Software mínimo requerido
+* Requirimientos adicionales: Texto que puede solicitar un reservador
