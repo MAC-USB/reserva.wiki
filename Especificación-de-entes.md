@@ -19,7 +19,6 @@ Descripción de los entes relevantes para el sistema. Cabe destacar que los ente
 **Atributos:**
 * Nombre
 * Teléfono
-* Correo
 * Persona de contacto (nombre solamente)
 
 ###3. Reservador
