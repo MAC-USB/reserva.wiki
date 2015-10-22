@@ -4,6 +4,7 @@
 
 1. [Especificación de entes](https://github.com/MAC-USB/reserva/wiki/Especificaci%C3%B3n-de-entes)
 2. [Especificación de recursos](https://github.com/MAC-USB/reserva/wiki/Especificacion-recursos)
+3. [Especificación de usuarios](https://github.com/MAC-USB/reserva/wiki/Especificaci%C3%B3n-de-usuarios)
 
 ### Autores
 * [AA - Amin Arria](https://github.com/aminarria)
