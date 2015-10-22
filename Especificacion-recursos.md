@@ -1,3 +1,5 @@
+**Rutas utilizadas por el servicio web del sistema para acceder a sus recursos**
+
 | Nombre   | URI            | GET   | POST   | PUT   | DELETE   |
 | -------- |:--------------:|:-----:|:------:|:-----:|:--------:|
 | Lista recursos | r/| Lista de recursos |
