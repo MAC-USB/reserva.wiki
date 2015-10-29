@@ -12,6 +12,7 @@
 * Puede ver detalles de las salas.
 * Puede enviar correos.
 * Modificar atributos de una sala.
+* Puede crear o modificar noticias.
 
 ###Reservador:
 * Puede eliminar su cuenta.
