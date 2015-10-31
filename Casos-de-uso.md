@@ -8,6 +8,7 @@
 
 ###Preparador:
 * Puede eliminar su cuenta.
+* Puede modificar los datos de su cuenta.
 * Puede ver las reservas.
 * Puede ver detalles de las salas.
 * Puede enviar correos.
@@ -16,6 +17,7 @@
 
 ###Reservador:
 * Puede eliminar su cuenta.
+* Puede modificar los datos de su cuenta.
 * Puede ver las reservas.
 * Puede ver detalles de las salas.
 * Puede enviar correos.
@@ -31,6 +33,7 @@
 
 ###Responsable:
 * Puede eliminar su cuenta.
+* Puede modificar los datos de su cuenta.
 * Puede ver las reservas.
 * Puede ver detalles de las salas.
 * Puede enviar correos.
@@ -43,6 +46,7 @@
 
 ###Encargado:
 * Puede eliminar su cuenta.
+* Puede modificar los datos de su cuenta.
 * Puede ver las reservas.
 * Puede ver detalles de las salas.
 * Puede enviar correos.
@@ -50,6 +54,7 @@
 * Cambiar su contraseña.
 
 ###Administrador:
+* Puede modificar los datos de su cuenta.
 * CRUD de usuarios.
 * CRUD de reservas.
 * CRUD de materias.
